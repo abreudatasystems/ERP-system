@@ -74,11 +74,7 @@ services:
           echo "Site ${SITE_NAME:-abyon.localhost} ja existe. Pulando criacao.";
           exit 0;
         fi;
-        bench new-site --no-mariadb-socket
-          --admin-password="${ADMIN_PASSWORD:-admin}"
-          --db-root-password="${DB_ROOT_PASSWORD:-admin}"
-          --install-app erpnext
-          --set-default "${SITE_NAME:-abyon.localhost}";
+        bench new-site --no-mariadb-socket --admin-password="${ADMIN_PASSWORD:-admin}" --db-root-password="${DB_ROOT_PASSWORD:-admin}" --install-app erpnext --set-default "${SITE_NAME:-abyon.localhost}";
     volumes:
       - sites:/home/frappe/frappe-bench/sites
     networks:
