@@ -40,6 +40,7 @@ Recarregue a página com **Ctrl+Shift+R**.
 | Subir                                  | `./iniciar.sh`                 |
 | Parar (mantém os dados)                | `./parar.sh`                   |
 | Parar e **apagar tudo** (zera o banco) | `./parar.sh --apagar-tudo`     |
+| **Atualizar** (ERPNext v15 + migrar)   | `git pull` e depois `./atualizar.sh` |
 | Reaplicar a marca ABYON                | `./aplicar-marca-abyon.sh`     |
 | Ver logs                               | `docker compose -p abyon logs -f` |
 
