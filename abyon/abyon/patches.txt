@@ -1,0 +1,2 @@
+# Patches do app ABYON.
+# Cada linha (sem #) e executada uma vez no `bench migrate`.

@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include abyon *.css
+recursive-include abyon *.csv
+recursive-include abyon *.html
+recursive-include abyon *.ico
+recursive-include abyon *.js
+recursive-include abyon *.json
+recursive-include abyon *.md
+recursive-include abyon *.png
+recursive-include abyon *.py
+recursive-include abyon *.svg
+recursive-include abyon *.txt
+recursive-exclude abyon *.pyc
