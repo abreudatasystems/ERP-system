@@ -1,0 +1,44 @@
+/* ===========================================================================
+   ABYON - Identidade visual (white-label sobre ERPNext)
+   Ajuste as cores abaixo para a paleta da sua marca.
+   =========================================================================== */
+:root {
+	--abyon-primary: #0b5cff;        /* azul ABYON */
+	--abyon-primary-dark: #0844c2;
+	--abyon-accent: #00c2a8;
+}
+
+/* Botoes primarios e elementos de destaque */
+.btn-primary,
+.btn-primary:focus {
+	background-color: var(--abyon-primary) !important;
+	border-color: var(--abyon-primary) !important;
+}
+.btn-primary:hover {
+	background-color: var(--abyon-primary-dark) !important;
+	border-color: var(--abyon-primary-dark) !important;
+}
+
+a,
+.text-primary {
+	color: var(--abyon-primary);
+}
+
+/* Logo da navbar com altura consistente */
+.navbar .app-logo,
+.navbar-brand img {
+	height: 24px;
+	width: auto;
+}
+
+/* Esconde referencias residuais de marca do rodape do desk, se houver */
+.navbar-brand .navbar-brand-text {
+	font-weight: 700;
+	letter-spacing: 0.5px;
+}
+
+/* Tela de login */
+.page-card .page-card-head .indicator,
+.for-login .page-card-head h4 {
+	color: var(--abyon-primary);
+}
